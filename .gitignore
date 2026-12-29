@@ -1,0 +1,22 @@
+# Build & packaging artifacts
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# PlatformIO cache
+.pio/
+firmware_esp32/.pio/
+firmware_esp8266/.pio/
+
+# Local runtime database & backups
+records/*.db
+records/backups/
+records/*.csv
+records/*.json
+records/*.md
+
+# OS files
+.DS_Store
+Thumbs.db
